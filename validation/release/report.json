@@ -136,6 +136,16 @@
       "log": "help-vt13_link.log"
     },
     {
+      "name": "help-vt13_triple",
+      "command": [
+        "tools/vt13_triple.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "log": "help-vt13_triple.log"
+    },
+    {
       "name": "help-serial_monitor",
       "command": [
         "examples/serial_monitor.py",

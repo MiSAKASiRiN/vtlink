@@ -6,4 +6,4 @@ from .protocol import (
 )
 from .diagnostics import decode_aa_type0, vt13_monitor, vt13_version_query, vt13_version_reply
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"

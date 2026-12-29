@@ -1,6 +1,6 @@
 {
   "package": "VT_Link_Development_Kit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-30",
   "files": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6499,
-      "sha256": "4856e3661c1abb49c348a9443723d50076d3726767916a31bbc56a64456fd7dc"
+      "bytes": 6920,
+      "sha256": "2564a4e6280388e2864074d49de0dbdb70a4e960f73f06a3197c3a98f1db459e"
     },
     {
       "path": "docs/01_快速接入.md",
@@ -59,6 +59,11 @@
       "sha256": "142262a2ad97269ffd9b6fbcafa6f0119c16451ce2fbb61259ebc8b4557c944f"
     },
     {
+      "path": "docs/08_VT13三通道.md",
+      "bytes": 5929,
+      "sha256": "8f28efe56e47c1408ea6aa46ca51456a6ba8686e9eb950c58a68e38932f3c25f"
+    },
+    {
       "path": "examples/offline_packets.py",
       "bytes": 681,
       "sha256": "5eabd5efed269d98b10c92ae3ef4a21b1274c8bf9f39a74cebc79a78a6830775"
@@ -67,6 +72,11 @@
       "path": "examples/serial_monitor.py",
       "bytes": 2249,
       "sha256": "da1633a6783895a84a8fe4edfee3cfd7f4b66e7c85328445ca1eddf5bf1d97a9"
+    },
+    {
+      "path": "examples/triple_peer.hpp",
+      "bytes": 5607,
+      "sha256": "26b4e8a9dc342f1b5dbb91f3f0b2377280628aacc6ca07ea54ce1dbd07784fd4"
     },
     {
       "path": "profiles/devices.json",
@@ -81,7 +91,7 @@
     {
       "path": "pyproject.toml",
       "bytes": 272,
-      "sha256": "ce1c20e2f1154c2c2d7cab05d1b83568fd323d5d50597d20f092a923ea1757fc"
+      "sha256": "cd60eacd1f359ba9118693efcdbb7942aaf6c15e76efaa32267446c71bb3254f"
     },
     {
       "path": "requirements.txt",
@@ -102,6 +112,11 @@
       "path": "tests/test_sdk.py",
       "bytes": 4824,
       "sha256": "c31d8309cfca4c6900b5292c6628cf0ee89fed454366076f948e76405989ad67"
+    },
+    {
+      "path": "tests/test_triple.py",
+      "bytes": 3155,
+      "sha256": "7aed4958482b4df13de1f8a114d07f8f8fe59e5b3cda637b5bb0d775c0ddf637"
     },
     {
       "path": "tests/test_vt13.py",
@@ -134,9 +149,14 @@
       "sha256": "fc7273b7cefeffd6245820c3c6416c19e3e160b2e4bd2bb3ee0be1f43ab350ee"
     },
     {
+      "path": "tools/triple_report.py",
+      "bytes": 4900,
+      "sha256": "ef3cece334a297965e57399ce6a62bc7e0354d6d757fcb60182eef42c580a0c0"
+    },
+    {
       "path": "tools/validate_offline.py",
-      "bytes": 4537,
-      "sha256": "e8aefe9c1f023b025628ddb85995b891977e3ea4f11f017c89a783e3bcf147d5"
+      "bytes": 4560,
+      "sha256": "f48bd1c16d535d2a14349b0eebab1558903e1fbe2715fb57936de05229ce63ee"
     },
     {
       "path": "tools/verify_integrity.py",
@@ -157,6 +177,11 @@
       "path": "tools/vt13_link.py",
       "bytes": 6021,
       "sha256": "bcc4467e32ef85b981e61bf1ccdc4602347b79b403a08a6609aa51d20bb7482b"
+    },
+    {
+      "path": "tools/vt13_triple.py",
+      "bytes": 8275,
+      "sha256": "7741c49d3937ecd6531afd1909ca735cd5f0c30c807f5fa190bca59154c0244a"
     },
     {
       "path": "validation/release/environment.json",
@@ -180,8 +205,8 @@
     },
     {
       "path": "validation/release/h264.decode.json",
-      "bytes": 909,
-      "sha256": "1b193c8e128360f29c837aff16bb007ba0bcc862e08646520dcf0d5cf4f651c0"
+      "bytes": 910,
+      "sha256": "2ec16ef47f304770c86e6bfdade9a50c0316a254e807a2d209d653591390077b"
     },
     {
       "path": "validation/release/h264.h264",
@@ -195,8 +220,8 @@
     },
     {
       "path": "validation/release/h264.log",
-      "bytes": 909,
-      "sha256": "1b193c8e128360f29c837aff16bb007ba0bcc862e08646520dcf0d5cf4f651c0"
+      "bytes": 910,
+      "sha256": "2ec16ef47f304770c86e6bfdade9a50c0316a254e807a2d209d653591390077b"
     },
     {
       "path": "validation/release/h264.png",
@@ -239,6 +264,11 @@
       "sha256": "efda8c170f54918e2cdc60418500098848e9c40b6a59fa0af5341085dcb8f48a"
     },
     {
+      "path": "validation/release/help-vt13_triple.log",
+      "bytes": 366,
+      "sha256": "44a83c986f0400d70f53f33a5f57494d57f73aff7288fd398dcfff58a18e6fdb"
+    },
+    {
       "path": "validation/release/hevc.log",
       "bytes": 212,
       "sha256": "52e3854fe8554beb43593afb445f950719d6a580e5a1afbd7168aa3bafc4a8e5"
@@ -250,23 +280,43 @@
     },
     {
       "path": "validation/release/package-check.json",
-      "bytes": 1175,
-      "sha256": "1ba10b792817481611c403581930b8fd0cc9a78d117fa38929ef12219f962c41"
+      "bytes": 1350,
+      "sha256": "57defdcfdf9d848cad6f0dfa01e5e995ba63767280830705906fd8604cc04b6e"
     },
     {
       "path": "validation/release/report.json",
-      "bytes": 3145,
-      "sha256": "6b669660c66c6bd1a273c7457785320608bea9a48fa379ef42ab786d755b7768"
+      "bytes": 3350,
+      "sha256": "fd54e51185bae2c4d50059067427f1678619a5edd9968ff8ea37d77cc6d04073"
     },
     {
       "path": "validation/release/sdk.log",
-      "bytes": 1740,
-      "sha256": "3da034e782ead1082c6d79d23b47efb04a18878fe5ac065cc0d1608c0bccd68e"
+      "bytes": 2196,
+      "sha256": "71e3b4105c97c78c3e9432a2000e666479e8b46c2e794040a8177cfd67306656"
+    },
+    {
+      "path": "validation/triple/b.json",
+      "bytes": 849,
+      "sha256": "2c8cffcdac09a4ea6b6f0b592f7987283be9b83a21b6a86325daa982076bcdd6"
+    },
+    {
+      "path": "validation/triple/c.json",
+      "bytes": 906,
+      "sha256": "e0b3fb74afd0602b6c5271624cfa9d48b2763c69a5886f0390c2ab9cc7809f5a"
+    },
+    {
+      "path": "validation/triple/d.json",
+      "bytes": 881,
+      "sha256": "1f997c6166bc7fecfd89b19e8562adf5fe8147c9c6dfb1d97ddbb498dc1f646e"
+    },
+    {
+      "path": "validation/triple/e.json",
+      "bytes": 875,
+      "sha256": "d3a2b41c41bdc8e5e22222b9e32c7b09478d679c77a9db95ef107e044accb914"
     },
     {
       "path": "vtlink/__init__.py",
       "bytes": 412,
-      "sha256": "bc180866949a2ebfdbca3b93591f21ae15736cb8357c7ef1f90e7b553a2163e9"
+      "sha256": "7f8baa098e26d1920b405da2a8dbe206d9712c52e2b997807432156dba3aa8a8"
     },
     {
       "path": "vtlink/__main__.py",

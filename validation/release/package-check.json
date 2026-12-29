@@ -3,7 +3,7 @@
   "hardware_access": false,
   "installed_sdk_matches_source": true,
   "installed_stdlib_only_check": true,
-  "installed_sdk_tests": 19,
+  "installed_sdk_tests": 25,
   "current_api_names_checked": true,
   "optional_dependencies_consistent": true,
   "relocated_without_installed_sdk": true,
@@ -34,18 +34,25 @@
       "passed": true
     },
     {
+      "file": "tools/vt13_triple.py",
+      "passed": true
+    },
+    {
       "file": "examples/serial_monitor.py",
       "passed": true
     }
   ],
-  "python_syntax_files": 23,
+  "python_syntax_files": 26,
   "documentation_python_syntax": true,
   "passed": true,
   "naming_and_external_path_scan": true,
   "python_310_syntax": true,
   "symlink_count": 0,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "duplex_memory_loopback": true,
   "archived_type0_matches": 6991,
-  "archived_duplex_windows": 5
+  "archived_duplex_windows": 5,
+  "archived_triple_windows": 4,
+  "triple_capture_memory_loopback": true,
+  "arm_peer_compiled": true
 }

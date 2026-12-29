@@ -1,0 +1,12 @@
+usage: vt13_triple.py [-h] {capture,replay} ...
+
+Fixed VT13 keyboard + DP27/UP27 bench. Use only with an isolated, disarmed
+test peer.
+
+positional arguments:
+  {capture,replay}
+    capture         send real keyboard and custom reports on an isolated bench
+    replay          offline .usb + .json + .ram
+
+options:
+  -h, --help        show this help message and exit

@@ -1,0 +1,41 @@
+{
+  "keyboard_target_hz": 75,
+  "keyboard_sent": 2250,
+  "keyboard_reports": 2125,
+  "keyboard_unique": 1977,
+  "keyboard_complete": 1977,
+  "keyboard_mismatches": 0,
+  "keyboard_repeats": 148,
+  "keyboard_hz": 65.9,
+  "max_skipped": 3,
+  "median_interval_ms": 15.0,
+  "max_interval_ms": 45,
+  "vt_hz": 70.867,
+  "host_keyboard_hz": 75.01,
+  "host_keyboard_max_gap_ms": 27.456,
+  "host_downlink_hz": 75.01,
+  "uplink_sent": 1500,
+  "uplink_received": 1496,
+  "uplink_missing": [
+    514,
+    714,
+    1114,
+    1214
+  ],
+  "uplink_duplicates": 0,
+  "uplink_tx_gap_count": 0,
+  "invalid_duml_bytes": 0,
+  "invalid_test_frames": 0,
+  "downlink_sent": 2250,
+  "downlink_received": 2249,
+  "downlink_missing": [
+    1278
+  ],
+  "downlink_duplicates": 0,
+  "downlink_invalid": 0,
+  "video_bytes": 38581901,
+  "decoded_frames": 0,
+  "resolution": null,
+  "neutral_tail": 322,
+  "gear_changes_from_disabled": 0
+}

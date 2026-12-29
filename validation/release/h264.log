@@ -31,7 +31,7 @@
     19742
   ],
   "capture_duration_seconds": 4.980717700000241,
-  "decode_elapsed_seconds": 0.5522829159890534,
+  "decode_elapsed_seconds": 0.35782170899619814,
   "errors": [],
   "ffmpeg_log_messages": 0,
   "ffmpeg_first_messages": [],
