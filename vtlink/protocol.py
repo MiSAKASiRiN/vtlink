@@ -24,8 +24,9 @@ def vt12_channel(x, y=None, sequence=0):
 
 
 def _custom(payload, command, sender, a5_sequence, transport_sequence, timestamp_ms, aa_type2, sequence):
-    if not isinstance(payload, (bytes, bytearray)) or len(payload) != 30:
-        raise ValueError("Custom payload must be exactly 30 bytes; no padding/truncation")
+    allowed = (30, 60) if command == 0x0311 else (30,)
+    if not isinstance(payload, (bytes, bytearray)) or len(payload) not in allowed:
+        raise ValueError(f"0x{command:04x} requires {' or '.join(map(str, allowed))} bytes; no padding/truncation")
     inner = business_frame(command, bytes(payload), a5_sequence)
     encoder = aa_type2_transport if aa_type2 else downlink_transport
     segment = encoder(inner, timestamp_ms=timestamp_ms, sequence=transport_sequence)
@@ -38,7 +39,7 @@ def vt12_custom(payload, *, a5_sequence=0, transport_sequence=0, timestamp_ms=0,
 
 
 def vt13_custom(payload, *, a5_sequence=0, transport_sequence=0, timestamp_ms=0):
-    """0311/30B in AA/type-2 format, with trailer; payload is opaque data."""
+    """0311/30B or 60B in AA/type-2 format, with trailer; payload is opaque data."""
     return _custom(payload, 0x0311, 0xAA, a5_sequence, transport_sequence, timestamp_ms, True, 0)
 
 

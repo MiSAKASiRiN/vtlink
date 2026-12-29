@@ -12,7 +12,6 @@ import multiprocessing
 import pathlib
 import plistlib
 import queue
-import struct
 import subprocess
 import sys
 import threading
@@ -22,6 +21,7 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from vtlink.wire import DumlParser, keyframe
+from vtlink import vt13_monitor
 
 REQUEST = bytes.fromhex('55 17 04 38 aa 0e 00 00 40 01 01 00 00 00 00 00 24 00 00 00 24 8f 06')
 CANCEL = bytes.fromhex('55 17 04 38 aa 0e 00 00 40 01 01 00 00 00 00 00 04 00 00 00 04 1c 47')
@@ -205,9 +205,9 @@ def main():
                     monitor = None
                     for frame in frames:
                         counts[f'{frame["set"]:02x}/{frame["id"]:02x}'] += 1
-                        if (frame['set'], frame['id']) == (0x3f, 0xf6) and len(frame['payload']) in (10, 12):
-                            values = struct.unpack_from('<5H', frame['payload'], len(frame['payload']) - 10)
-                            monitor = dict(zip(('0302', '0309', '0310', 'rc', 'keyboard'), values))
+                        counters = vt13_monitor(frame)
+                        if counters is not None:
+                            monitor = counters
                     with state_lock:
                         first = state['serial_frames'] == 0 and bool(frames)
                         state['serial_bytes'] += len(data)

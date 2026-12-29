@@ -1,7 +1,7 @@
 {
   "package": "VT_Link_Development_Kit",
-  "version": "1.0.0",
-  "date": "2026-11-17",
+  "version": "1.1.0",
+  "date": "2026-12-30",
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5896,
-      "sha256": "7663f6836bb8212630f40cd8224623314edba3107c576040eb5b3d3aaa55a787"
+      "bytes": 6499,
+      "sha256": "4856e3661c1abb49c348a9443723d50076d3726767916a31bbc56a64456fd7dc"
     },
     {
       "path": "docs/01_快速接入.md",
@@ -40,18 +40,23 @@
     },
     {
       "path": "docs/04_通信协议.md",
-      "bytes": 6237,
-      "sha256": "68c013258e65c0aa7e779e1177b13a904f139f6466e9abba446c1971a2916295"
+      "bytes": 6500,
+      "sha256": "2380ec778bfe6d93cf6fb904f45f5cdc65929a2dde91830050987e3ac093742d"
     },
     {
       "path": "docs/05_SDK接口.md",
-      "bytes": 5147,
-      "sha256": "a54619bcd285ccba902a0754b913ce8970365bc593abf17353b9182966984cc6"
+      "bytes": 5569,
+      "sha256": "25633495c969a0305d62f782361e67075bf31b1e112ffb0ee64e55d00b5dddd8"
     },
     {
       "path": "docs/06_排障与验证.md",
       "bytes": 2335,
       "sha256": "b128e81ab3b6ff1b6bd2193adec7a9213611e3d72fa66b9ab661e615f4fb1321"
+    },
+    {
+      "path": "docs/07_VT13诊断.md",
+      "bytes": 4599,
+      "sha256": "142262a2ad97269ffd9b6fbcafa6f0119c16451ce2fbb61259ebc8b4557c944f"
     },
     {
       "path": "examples/offline_packets.py",
@@ -65,8 +70,8 @@
     },
     {
       "path": "profiles/devices.json",
-      "bytes": 895,
-      "sha256": "cd9d9cbe8c9581b011278bfe72342e5a50fdcf4b95bd38c1a581a46b7619e194"
+      "bytes": 1032,
+      "sha256": "3812751d8579dc1412619cca4b98609cc63afaee912d911c5f5fef5db58b2949"
     },
     {
       "path": "profiles/vt13-vectors.json",
@@ -76,7 +81,7 @@
     {
       "path": "pyproject.toml",
       "bytes": 272,
-      "sha256": "9eda75b857d5ef0718ceaea99e41dbf4a5337e5daf18bf17be3de3b5b3ae64f8"
+      "sha256": "ce1c20e2f1154c2c2d7cab05d1b83568fd323d5d50597d20f092a923ea1757fc"
     },
     {
       "path": "requirements.txt",
@@ -95,8 +100,13 @@
     },
     {
       "path": "tests/test_sdk.py",
-      "bytes": 4727,
-      "sha256": "3c32a45d32b100f8ab5947172c0535c231e98e4996d9c55393fb6c81ddceac95"
+      "bytes": 4824,
+      "sha256": "c31d8309cfca4c6900b5292c6628cf0ee89fed454366076f948e76405989ad67"
+    },
+    {
+      "path": "tests/test_vt13.py",
+      "bytes": 4742,
+      "sha256": "b9b2de9149014de5d9d326b95db395be165a7e5517ad411b15455f59783326ef"
     },
     {
       "path": "tools/capture_vt13.py",
@@ -120,13 +130,13 @@
     },
     {
       "path": "tools/macos_probe.py",
-      "bytes": 17375,
-      "sha256": "ce3b1bd2fbde227a166b92e1f3766061a32b75a637d91dde9836f0730798d9a8"
+      "bytes": 17225,
+      "sha256": "fc7273b7cefeffd6245820c3c6416c19e3e160b2e4bd2bb3ee0be1f43ab350ee"
     },
     {
       "path": "tools/validate_offline.py",
-      "bytes": 4516,
-      "sha256": "62d717a5e71414b44ca4a6c66bb9fde1f06b61759638c880a68b2e0888ae2165"
+      "bytes": 4537,
+      "sha256": "e8aefe9c1f023b025628ddb85995b891977e3ea4f11f017c89a783e3bcf147d5"
     },
     {
       "path": "tools/verify_integrity.py",
@@ -144,9 +154,14 @@
       "sha256": "f713f2a795008da4e7f17f2aff794d6c108013001db73d0b1089c1bf4d849372"
     },
     {
+      "path": "tools/vt13_link.py",
+      "bytes": 6021,
+      "sha256": "bcc4467e32ef85b981e61bf1ccdc4602347b79b403a08a6609aa51d20bb7482b"
+    },
+    {
       "path": "validation/release/environment.json",
-      "bytes": 261,
-      "sha256": "c8d8af208cbffd7637168f32329841445b1461cad4626460bd975d7fa44b7bf7"
+      "bytes": 256,
+      "sha256": "a09b448aaed7c68ac0d139db7c2a8640fcbb348ccd1829b1fd44688b48c27087"
     },
     {
       "path": "validation/release/example.log",
@@ -160,13 +175,13 @@
     },
     {
       "path": "validation/release/frames-vt13.log",
-      "bytes": 802,
-      "sha256": "ef7d09201b468debdfb8e5da034d32f0ef1b6ccca35f0cc26112be979e897987"
+      "bytes": 1101,
+      "sha256": "6b4105062b9cc0c34a61e44e76d1cd0aedf349f9d4eac8929b853c51abe75394"
     },
     {
       "path": "validation/release/h264.decode.json",
       "bytes": 909,
-      "sha256": "55d5422a4922c10c3e7b4896e58597cc8786b5d513b966cf58eddf6ae833bfda"
+      "sha256": "1b193c8e128360f29c837aff16bb007ba0bcc862e08646520dcf0d5cf4f651c0"
     },
     {
       "path": "validation/release/h264.h264",
@@ -181,7 +196,7 @@
     {
       "path": "validation/release/h264.log",
       "bytes": 909,
-      "sha256": "55d5422a4922c10c3e7b4896e58597cc8786b5d513b966cf58eddf6ae833bfda"
+      "sha256": "1b193c8e128360f29c837aff16bb007ba0bcc862e08646520dcf0d5cf4f651c0"
     },
     {
       "path": "validation/release/h264.png",
@@ -219,6 +234,11 @@
       "sha256": "5b9f99665a8a7b8e0226c8dc94d467d4feed8bac54debdf212233356651c3b4e"
     },
     {
+      "path": "validation/release/help-vt13_link.log",
+      "bytes": 528,
+      "sha256": "efda8c170f54918e2cdc60418500098848e9c40b6a59fa0af5341085dcb8f48a"
+    },
+    {
       "path": "validation/release/hevc.log",
       "bytes": 212,
       "sha256": "52e3854fe8554beb43593afb445f950719d6a580e5a1afbd7168aa3bafc4a8e5"
@@ -230,33 +250,43 @@
     },
     {
       "path": "validation/release/package-check.json",
-      "bytes": 1220,
-      "sha256": "a8f59d048730c63f1fd9be5f239502a7e5af4f464b29f9d4cae4fc03d8d1dbd8"
+      "bytes": 1175,
+      "sha256": "1ba10b792817481611c403581930b8fd0cc9a78d117fa38929ef12219f962c41"
     },
     {
       "path": "validation/release/report.json",
-      "bytes": 2946,
-      "sha256": "d4d9e47f2ca07c8f84a0f90411ee5427d598b3b0da225c3f8f40ea3624a10534"
+      "bytes": 3145,
+      "sha256": "6b669660c66c6bd1a273c7457785320608bea9a48fa379ef42ab786d755b7768"
     },
     {
       "path": "validation/release/sdk.log",
-      "bytes": 1289,
-      "sha256": "b0eb165608c6e803b6172ac1c3df5ac1aba0be24ad18767ea0f5aca81f187cbd"
+      "bytes": 1740,
+      "sha256": "3da034e782ead1082c6d79d23b47efb04a18878fe5ac065cc0d1608c0bccd68e"
     },
     {
       "path": "vtlink/__init__.py",
-      "bytes": 317,
-      "sha256": "0c3d6dd1f3fc473a578010396605af7445195efadc399e2bcb492b81fe243090"
+      "bytes": 412,
+      "sha256": "bc180866949a2ebfdbca3b93591f21ae15736cb8357c7ef1f90e7b553a2163e9"
     },
     {
       "path": "vtlink/__main__.py",
-      "bytes": 2694,
-      "sha256": "f31acb8d335ea41259e7a59d30ccec257e11f0d69a5385610d1c373dd188cc26"
+      "bytes": 2803,
+      "sha256": "4d21cc9ff13947aabaa39604d10972c742bf394c6a74833db834723c7666c276"
     },
     {
       "path": "vtlink/business.py",
       "bytes": 5672,
       "sha256": "c1e67c2629593da227985a0864829879eaa76b0f7a2a2431686e2793595fa256"
+    },
+    {
+      "path": "vtlink/diagnostics.py",
+      "bytes": 2490,
+      "sha256": "995444d3304c0fc7d4bad21812b39a9d27a08cee4874d3d73878fd09032d86c1"
+    },
+    {
+      "path": "vtlink/duplex.py",
+      "bytes": 4156,
+      "sha256": "82e7cf2af4f671d570466e4dd0ce81fe2682deb0711d552c1c33d1b3223f798a"
     },
     {
       "path": "vtlink/hevc.py",
@@ -265,8 +295,8 @@
     },
     {
       "path": "vtlink/protocol.py",
-      "bytes": 2774,
-      "sha256": "c2a50a7e7265ced54c20d01d951a0eb296a13504362bab438ec9e13c14f77ff8"
+      "bytes": 2870,
+      "sha256": "130814269563ec5fdcbd70c88defe291b7e7f9dc905504479ed5619bdb46a606"
     },
     {
       "path": "vtlink/vt12_commands.py",

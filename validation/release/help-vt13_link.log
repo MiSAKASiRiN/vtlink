@@ -1,0 +1,13 @@
+usage: vt13_link.py [-h] {versions,duplex,peer,replay} ...
+
+VT13 Protocol CDC diagnostics. Replay is offline. Never opens Debug or video.
+
+positional arguments:
+  {versions,duplex,peer,replay}
+    versions            query both modules, no firmware changes
+    duplex              36 s fixed traffic for an isolated DP27 test peer
+    peer                standalone VT03 UART test peer, no MCU attached
+    replay              no hardware, optional peer receipt
+
+options:
+  -h, --help            show this help message and exit

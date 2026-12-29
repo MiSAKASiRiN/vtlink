@@ -1,6 +1,6 @@
 # OmniX VTLink VT02/12 · VT03/13 图传SDK
 
-版本 **1.0.0** · 整理日期 **2026-11-17** · Python 协议层要求 **3.10+**
+版本 **1.1.0** · 更新日期 **2026-12-30** · Python 协议层要求 **3.10+**
 
 本项目由Sirin (m@sirin.moe | misaka@sirin.moe) 开发
 
@@ -29,12 +29,22 @@
 | 样本分辨率         | 1280×720                  | 1920×1080；亦有其他尺寸记录          |
 | 主机协议串口       | CDC Control 4 / Data 5     | Protocol CDC Control 2 / Data 3       |
 | 主机串口设置       | 961200、8N1、无流控        | 961200、8N1、无流控                   |
-| 自定义下行参考     | `0x0302`，30 字节          | 当前`0x0311`，30 字节                 |
+| 自定义下行参考     | `0x0302`，30 字节          | `0x0311`，30 或 60 字节                 |
 | 主动关键帧请求     | 无成功命令                 | Protocol 串口 DUML`01/01` 请求及取消  |
 
 注意到，老图传使用的是USB虚拟网卡枚举，而新图传直接使用了USB Bulk枚举
 
 视频解码需要完整参数集和关键帧。VT12 建议先启动接收端和 SDK，再启动发送端；中途接入时需等待 SPS/PPS 和 IDR，恢复前可能无图或出现损坏画面。VT13 预览工具会通过 Protocol CDC 请求关键帧，并等待 VPS/SPS/PPS 和 IRAP 完成同步。
+
+## 1.1.0 图传自定义数据
+
+VT13 下行可传 30 或 60 字节，VT12 保持 30 字节。上行 0310 的 300 字节数据可直接用 `UplinkDecoder` 解析。新增 [两端版本查询、监视计数、AA/type-0 与双向压测](docs/07_VT13诊断.md)。压测工具需配套测试端，普通固件使用者请先看离线示例。
+
+```python
+from vtlink import vt13_custom
+packet = vt13_custom(bytes(range(60)), a5_sequence=1, transport_sequence=1)
+assert len(packet) == 93
+```
 
 ## 从这里开始
 
@@ -69,13 +79,14 @@ Windows 对应解释器为 `.venv\Scripts\python.exe`。协议模块可用 `pyth
 | [04 通信协议](docs/04_通信协议.md)     | DUML、A5、CRC、AA/type-2 封装、命令与键鼠字节布局 |
 | [05 SDK 接口](docs/05_SDK接口.md)      | Python API、上下行示例、串口集成                  |
 | [06 排障与验证](docs/06_排障与验证.md) | 枚举、无图、花屏、串口占用、逐层接收确认          |
+| [07 VT13 诊断](docs/07_VT13诊断.md) | 两端版本、监视字段、AA/type-0 和双向压测 |
 | [包结构与组件](COMPONENTS.md)          | 包内模块、运行依赖与组件说明                      |
 
 ## 目录
 
 ```text
 vtlink/                可导入的协议 SDK；公开 API 均只生成/解析字节
-tools/                 两代视频工具、完整性校验、离线验证入口
+tools/                 两代视频工具、VT13 诊断、完整性校验、离线验证入口
 examples/              离线封包、显式串口监听/状态查询/关键帧请求
 tests/                 当前 SDK 固定向量、CRC、断包与边界测试
 profiles/              机器可读设备参数

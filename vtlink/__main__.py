@@ -29,6 +29,7 @@ def main():
                            transmitter_uart_query=vt02_query_channel())
         else:
             packets = dict(keyframe_request=vt13_keyframe(True), keyframe_cancel=vt13_keyframe(False),
+                           custom_60=vt13_custom(bytes(range(60)), timestamp_ms=1000, transport_sequence=1),
                            custom_example=vt13_custom(bytes(range(30)), timestamp_ms=1000, transport_sequence=1))
             packets.update({f'keyboard_neutral_{i}': p for i,p in enumerate(vt13_keyboard(InputState()))})
         result = {'transmitted': False, 'family': args.family,

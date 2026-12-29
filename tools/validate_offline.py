@@ -38,7 +38,7 @@ def main():
         ('example',['examples/offline_packets.py']),
     ]
     for file in ('tools/vt12_video.py','tools/vt12_macos_rndis.py','tools/macos_preview.py',
-                 'tools/macos_probe.py','tools/capture_vt13.py','examples/serial_monitor.py'):
+                 'tools/macos_probe.py','tools/capture_vt13.py','tools/vt13_link.py','examples/serial_monitor.py'):
         tasks.append(('help-'+pathlib.Path(file).stem,[file,'--help']))
     results=[]
     for name, command in tasks:

@@ -1,7 +1,7 @@
 {
   "capture": "samples/vt12-startup.udpbin",
   "header_bytes": 8,
-  "av_version": "19.0.2",
+  "av_version": "19.0.1",
   "show_all": false,
   "decode_exceptions": 0,
   "corrupt_frames": 0,
@@ -31,7 +31,7 @@
     19742
   ],
   "capture_duration_seconds": 4.980717700000241,
-  "decode_elapsed_seconds": 1.1956264170003124,
+  "decode_elapsed_seconds": 0.5522829159890534,
   "errors": [],
   "ffmpeg_log_messages": 0,
   "ffmpeg_first_messages": [],

@@ -35,8 +35,11 @@ class ProtocolTests(unittest.TestCase):
 
     def test_payload_limits(self):
         for encoder in (vt12_custom,vt13_custom):
-            for payload in (b'',bytes(29),bytes(31),bytes(60),'x'*30):
+            for payload in (b'',bytes(29),bytes(31),bytes(59),bytes(61),'x'*30,'x'*60):
                 with self.assertRaises(ValueError):encoder(payload)
+
+        with self.assertRaises(ValueError):
+            vt12_custom(bytes(60))
 
     def test_channel_and_query_vectors(self):
         self.assertEqual(vt12_query().hex(),'550d04338a0e0000400961eb31')

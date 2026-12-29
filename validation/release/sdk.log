@@ -10,8 +10,15 @@ test_transmitter_manual_vectors (test_sdk.ProtocolTests.test_transmitter_manual_
 test_uplink_fragmented_a5_and_bad_transport (test_sdk.ProtocolTests.test_uplink_fragmented_a5_and_bad_transport) ... ok
 test_vt12_hardware_capture (test_sdk.ProtocolTests.test_vt12_hardware_capture) ... ok
 test_vt13_independent_current_vector (test_sdk.ProtocolTests.test_vt13_independent_current_vector) ... ok
+test_300_fragmented (test_vt13.VT13Tests.test_300_fragmented) ... ok
+test_60_wire (test_vt13.VT13Tests.test_60_wire) ... ok
+test_aa0 (test_vt13.VT13Tests.test_aa0) ... ok
+test_duplex_accounting (test_vt13.VT13Tests.test_duplex_accounting) ... ok
+test_duplex_frames (test_vt13.VT13Tests.test_duplex_frames) ... ok
+test_monitor_layouts (test_vt13.VT13Tests.test_monitor_layouts) ... ok
+test_version_match (test_vt13.VT13Tests.test_version_match) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.001s
+Ran 19 tests in 0.009s
 
 OK

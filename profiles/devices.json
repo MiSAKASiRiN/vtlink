@@ -27,6 +27,10 @@
     "baud": 961200,
     "custom_command": 785,
     "custom_payload_bytes": 30,
+    "custom_payload_sizes": [30, 60],
+    "uplink_command": 784,
+    "uplink_payload_bytes": 300,
+    "monitor_payload_sizes": [10, 12],
     "sender": 170,
     "keyframe_request_verified": true
   },

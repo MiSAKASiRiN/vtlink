@@ -126,6 +126,16 @@
       "log": "help-capture_vt13.log"
     },
     {
+      "name": "help-vt13_link",
+      "command": [
+        "tools/vt13_link.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "log": "help-vt13_link.log"
+    },
+    {
       "name": "help-serial_monitor",
       "command": [
         "examples/serial_monitor.py",

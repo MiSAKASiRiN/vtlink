@@ -12,7 +12,7 @@
 | `vt12_query(sequence=0)`                | VT12 接收端模式查询 DUML                                            |
 | `vt12_channel(x, y=None, sequence=0)`   | 生成 1–6 信道配置；y 省略时等于 x                                  |
 | `vt12_custom(payload, ...)`             | 0302/30B，默认 AA/type-2 传输格式；`aa_type2=False` 选择 A5/type-2 传输格式 |
-| `vt13_custom(payload, ...)`             | 0311/30B，AA/type-2 传输格式                                               |
+| `vt13_custom(payload, ...)`             | 0311/30B 或 60B，AA/type-2 传输格式                                               |
 | `vt12_keyboard(...)`                    | VT12 0304 键鼠封装，带完整尾部                                      |
 | `vt13_keyboard(InputState(...))`        | 返回 receiver 06/0E 的两条报告                                      |
 | `vt13_keyframe(True/False)`             | 请求 / 取消 VT13 关键帧                                             |
@@ -21,6 +21,10 @@
 | `DumlParser().feed(data)`               | CRC 合法的 DUML 字典列表，包含 raw、payload、地址、序号、set/id     |
 | `A5Parser().feed(data)`                 | `(command, payload, sequence, raw)` 元组列表                        |
 | `UplinkDecoder().feed(data)`            | 已支持封装的消息列表及类型；未知/坏传输抛出 ValueError              |
+| `decode_aa_type0(segment)` | 校验单段并返回内部字节 |
+| `vt13_version_query(module, sequence=0)` | 生成 vt03 或 vt13 的版本查询 |
+| `vt13_version_reply(frame, module, sequence=0)` | 匹配后返回版本字典，无关帧返回 None |
+| `vt13_monitor(frame)` | 匹配 3F/F6 后按 10 或 12 字节布局返回计数字典 |
 | `vtlink.hevc.SyncDecoder().feed(data)`  | HEVC 实时同步解码；需 PyAV，返回`(frames, needs_reset)`             |
 
 `vt12_custom()` 的 `aa_type2` 参数选择传输格式：`True` 为 AA/type-2，`False` 为 A5/type-2。两种格式的类型字段均为 `0x02`。
@@ -85,4 +89,4 @@ def receive(chunk):
 
 ## 接口范围
 
-VT12 下行使用带完整 4 字节尾部的 A5/type-2 或 AA/type-2 传输格式；VT13 自定义下行使用 `vt13_custom()`。上行解码支持已识别的 raw-A5/type-2。
+VT12 下行使用带完整 4 字节尾部的 A5/type-2 或 AA/type-2 传输格式；VT13 自定义下行使用 `vt13_custom()`。上行解码支持已识别的 raw-A5/type-2。AA/type-0 和压测工具用法见 [VT13 诊断](07_VT13诊断.md)。
